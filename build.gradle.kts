@@ -51,7 +51,7 @@ repositories {
 
 dependencies {
     implementation("com.renomad:minum:11.0.4")
-    implementation("io.github.tanin47:jmigrate:0.4.0")
+    implementation("io.github.tanin47:jmigrate:0.7.0")
     api("org.postgresql:postgresql:42.7.14")
     api("com.eclipsesource.minimal-json:minimal-json:0.9.5")
 
