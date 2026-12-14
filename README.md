@@ -189,8 +189,9 @@ How to develop
 ---------------
 
 1. Run `npm install` to install all dependencies.
-2. Run `./setup/setup_db.sh` to create the local Postgres databases: `jping_dev` for development and `jping_test` for
-   the tests.
+2. Run `docker compose up` to start Postgres in the foreground. On the first start, it creates the databases from
+   `setup/db.sql`: `jping_dev` for development and `jping_test` for the tests.
+   * If you'd rather use your own local Postgres, run `./setup/setup_db.sh` instead.
 3. On a separate terminal, run `npm run hmr`. It serves the frontend code and hot-reloads its changes.
 4. Run `./gradlew run` to run the web server at http://localhost:9090.
    * It sets `JPING_LOCAL_DEV=true`, which turns on the dev mode, and uses the `jping_dev` database.
